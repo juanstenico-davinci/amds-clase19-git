@@ -60,9 +60,10 @@ class Producto:
     #          self.categoria = categoria
     #   3) Pasá una categoria al crear cada Producto en main()  (ej: "Perifericos")
     # ---------------------------------------------------------------------
-    def __init__(self, nombre: str, subtotal: float):
+    def __init__(self, nombre: str, subtotal: float, categoria):
         self.nombre = nombre
         self.subtotal = subtotal
+        self.categoria = categoria
 
     def precio_final(self) -> float:
         """Devuelve el precio final con IVA, redondeado a 2 decimales."""
